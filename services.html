@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+</head>
+<body>
+    <!------------------Header--------------->
+    <header class="header">
+        <a href="#"><img src="logo.jpg" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+
+    <!--------Sub-Header Section-------->
+    <section class="sub-header" id="sub-header">
+        <h1>My <span>Services</span></h1>
+    </section>
+    
+    <!---------Services Section---------->
+    <section class="services" id="#services">
+        <div class="text-title">
+            <h2>What <span>I Do?</span></h2>
+        </div>
+        <div class="services-content">
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-code"></i>
+                </div>
+                <h3>Frontend Development</h3>
+                <p>I specialize in Frontend Development with a focus on creating responsive and user-friendly interfaces. Using modern technologies and best practices, I build seamless web experiences that engage users and drive results, helping brands connect better with their audiences.</p>
+                <a href="https://wa.me/2349025713847" class="btn">Start a Project</a>   
+            </div>
+            <div class="box">
+                <div class="icons">
+                    <i class="bx bx-palette"></i>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>I craft user-centered designs that prioritize usability and aesthetic appeal, ensuring a seamless and engaging user experience across various digital platforms. From research to wireframing to prototyping, I create intuitive and visually appealing digital experiences and also ensure every detail serves the user's needs.</p>
+                <a href="https://wa.me/2349025713847" class="btn">Start a Project</a>
+            </div>
+            <div class="box">
+            <div class="icons">
+                <i class="bx bx-pen"></i>
+            </div>
+            <h3>Graphics Design</h3>
+            <p>As a graphic designer, I create visually compelling designs that communicate messages effectively. I specialize in crafting unique and impactful graphics for various mediums, including branding, marketing materials, and digital content, helping businesses stand out and connect with their audiences.</p>
+            <a href="https://wa.me/2349025713847" class="btn">Start a Project</a>
+           </div>
+    </section>
+
+    <section class="others">
+    <div class="sub-text-title">
+        <h2>Other <span>Services</span></h2>
+    </div>
+    <div class="others-img">
+        <img src="training.jpg" alt="">
+        <span class="circle-spin"></span>
+    </div>
+
+    <div class="others-text">
+        <h3><span>Web Development </span>Training</h3>
+        <p>I offer comprehensive web development training programs designed to equip individuals with the skills and knowledge needed to succeed in the field. My training sessions are interactive and hands-on, providing participants with practical experience and real-world applications. </p>
+    </div>
+    <div>
+        <a href="https://wa.me/2349025713847" class="btn">Enroll Now</a>
+    </div>
+   </section>
+    
+
+    <!-----Footer Section-------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design With <i class='bx bxs-heart'></i> By Ayoola</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bxs-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!---JS for Tooggle menu------->
+    <script>
+        var navMenu = document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

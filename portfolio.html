@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+</head>
+<body>
+    <!---------------------------------Header--------------------------------->
+    <header class="header">
+        <a href="#"><img src="logo.jpg" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+
+    <!-----------------------Sub-Header Section--------------------------->
+    <section class="sub-header" id="sub-header">
+        <h1>Recent <span>Projects</span></h1>
+    </section>
+    
+    <!-----------------------------Portfolio Section--------------------------->
+    <section class="portfolio" id="portfolio">
+        <div class="text-title">
+            <h2><span>Frontend Development</span> Projects</h2>
+        </div>
+        <div class="portfolio-content">
+           
+            <div class="row">
+                <img src="paypal.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>Using color, typography, imagery, and layout to create a cohesive and engaging visual experience for the audience.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+            <div class="row">
+                <img src="coursera.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>Using color, typography, imagery, and layout to create a cohesive and engaging visual experience for the audience.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+            
+        </div>
+    </section>     
+
+
+    <!-----------------------------Other Projects Section--------------------------->
+    <section class="portfolio" id="portfolio">
+        <div class="text-title">
+            <h2><span>Other Design</span> Projects</h2>
+        </div>
+        <div class="portfolio-content">
+           <div class="row">
+                <img src="yoola.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5>
+                    <p>Using color, typography, imagery, and layout to create a cohesive and engaging visual experience for the audience.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+            <div class="row">
+                <img src="begin.jpg" alt="">
+                <div class="cover">
+                    <h5>Visual Designs</h5> 
+                    <p>Using color, typography, imagery, and layout to create a cohesive and engaging visual experience for the audience.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>     
+
+    <!-----------------------------Other Projects Section--------------------------->
+    <section class="portfolio" id="portfolio">
+        <div class="text-title">
+            <h2><span>Branding</span> Projects</h2>
+        </div>
+        <div class="portfolio-content">
+           <div class="row">
+                <img src="bloom.jpg" alt="">
+                <div class="cover">
+                    <h5>Branding</h5>
+                    <p>Creating a unique identity for a business or product. It involves developing a consistent visual and messaging strategy that communicates the values, personality, and promise of the brand to its target audience.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+            <div class="row">
+                <img src="form.jpg" alt="">
+                <div class="cover">
+                    <h5>UI/UX Design</h5>
+                    <p>Creating user interfaces and experiences that are intuitive, engaging, and effective. It involves understanding user needs and behaviors to design interfaces that enhance usability and provide a seamless experience across digital platforms.</p>
+                    <a href="#"><i class="bx bx-link-external"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-------------------------Footer Section------------------------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design With <i class='bx bxs-heart'></i> By Ayoola</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bxs-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-----------JS for Tooggle menu------------------------>
+    <script>
+        var navMenu = document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

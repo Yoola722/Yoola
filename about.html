@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+</head>
+<body>
+    <!---------------------------------Header--------------------------------->
+    <header class="header">
+        <a href="#"><img src="logo.jpg" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+
+    <!-----------------------Sub-Header Section--------------------------->
+    <section class="sub-header" id="sub-header">
+        <h1>About <span>Me</span></h1>
+    </section>
+    
+    <!-----------------------------About Section--------------------------->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="about.jpg" alt="about">
+        </div>
+        <div class="about-text">
+            <h4><span>I'm a </span>Design Technologist</h4>
+            <p>Who combines creativity with technical expertise to deliver exceptional results. With a background in both design and technology, I bring a unique perspective to my work, combining creativity with technical expertise to deliver exceptional results.<br>
+               Whether it's designing user interfaces, developing web applications, or exploring emerging technologies, I am always eager to push the boundaries of what's possible and create meaningful experiences for users. I'm here to help you bring your ideas to life and create innovative solutions that meet your needs.
+               With a strong foundation in both design and technology, I am confident in my ability to create innovative solutions that not only meet but exceed the expectations of users. I am excited to continue exploring new technologies and pushing the boundaries of what's possible in the world of design and development<br><br>
+               When I'm not working on a project, you can find me exploring new technologies, attending design and development conferences, or sharing my knowledge through workshops and online tutorials. And when I'm not doing any of that, I'm probably reading Novels or trying out new recipes in the kitchen. I believe that a good work-life balance is essential for creativity and productivity, and I strive to maintain that balance in my life. This allows me to bring fresh ideas and perspectives to my work, and to continue growing as a designer and technologist.           </p> 
+            <a href="#" class="btn">Let's Talk</a>
+        </div>
+    </section>
+
+   <section class="others" id="others">
+    <div class="sub-text-title">
+        <h2>Why <span>Me?</span></h2>
+    </div>
+    <div class="others-img">
+        <img src="logo.jpg" alt="">
+        <span class="circle-spin"></span>
+    </div>
+
+    <div class="others-text">
+        <h3><span>As</span> a Design Technologist and a Web Development Trainer</h3>
+        <p>
+        - I am a passionate designer and technologist with a keen eye for detail and a love for creating innovative solutions. With a background in both design and technology, I bring a unique perspective to my work, combining creativity with technical expertise to deliver exceptional results. Whether it's designing user interfaces, developing web applications, or exploring emerging technologies.<br><br>
+        - I am also a dedicated web development trainer, committed to sharing my knowledge and empowering others to succeed in the world of technology. Through engaging and interactive training sessions, I strive to inspire and equip aspiring developers with the skills they need to thrive in the ever-evolving digital landscape.<br><br>
+        - With a strong foundation in both design and technology, I am confident in my ability to create innovative solutions that not only meet but exceed the expectations of users. I am excited to continue exploring new technologies and pushing the boundaries of what's possible in the world of design and development.
+        </p>
+    </div>
+    <div>
+        <a href="#" class="btn">Hire Me</a>
+    </div>
+   </section>
+    
+    <!-------------------------Footer Section------------------------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design With <i class='bx bxs-heart'></i> By Ayoola</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bxs-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-----------JS for Tooggle menu------------------------>
+    <script>
+        var navMenu = document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

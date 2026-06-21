@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+</head>
+<body>
+    <!---------------------------------Header--------------------------------->
+    <header class="header">
+        <a href="#"><img src="logo.jpg" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx bx-menu' onclick="openMenu()"></i>
+    </header>
+
+    <!-----------------------Sub-Header Section--------------------------->
+    <section class="sub-header" id="sub-header">
+        <h1>Contact <span>Me!</span></h1>
+    </section>
+    
+   <!------------------------Contact Section ---------------------->
+   <section class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.046814918927!2d3.3872697747531806!3d6.5157589934766955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8d24c04d3e75%3A0x7347f1a6be13e004!2sUniversity%20of%20Lagos!5e0!3m2!1sen!2sng!4v1777526045182!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+   </section>
+   <section class="contact" id="contact">
+        <div class="contact-text">
+            <h4 class="dot">Whatever your project may be...</h4>
+            <p>As a design technologist, I am passionate about creating innovative solutions that bridge the gap between aesthetics and functionality. Let's talk about your specific needs and how I can help you achieve them.</p>
+            <div class="list">
+                <li><a href="#">+2348059563679</a></li>
+                <li><a href="#">jimohayoolarofiat722@gmail.com</a></li>
+                <li><a href="https://youtube.com/@ayoolarofiat-l8c?si=2aqDYOduzPlexRfe">Like, Share and Subscribe</a></li>
+            </div>
+            <div class="icons">
+                <a href="https://www.facebook.com/profile.php?id=100084759460740"><i class="bx bxl-facebook"></i></a>
+                <a href="https://x.com/ayoola_722"><i class="bx bxl-twitter"></i></a>
+                <a href="https://www.instagram.com/ayoola_gold722?igsh=aXZqM3c1OXV4czJp"><i class="bx bxl-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/jimoha1b20b387"><i class="bx bxl-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="contact-form">
+                <form action="#">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="number" placeholder="Your Phone Number" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <input type="submit" class="submit" value="Send Message">
+                </form>
+            </div>
+    </section>
+    
+    
+    <!-------------------------Footer Section------------------------->
+    <footer class="footer">
+        <div class="attribution">
+            <p>Design With <i class='bx bxs-heart'></i> By Ayoola</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bxs-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-----------JS for Tooggle menu------------------------>
+    <script>
+        var navMenu = document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
